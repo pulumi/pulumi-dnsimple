@@ -334,7 +334,7 @@ class RegisteredDomainTimeoutsArgs:
 
 
 class GetCertificateTimeoutsArgsDict(TypedDict):
-    read: NotRequired[_builtins.str]
+    read: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (String) - The timeout for the read operation, e.g., `5m`.
     """
@@ -342,23 +342,23 @@ class GetCertificateTimeoutsArgsDict(TypedDict):
 @pulumi.input_type
 class GetCertificateTimeoutsArgs:
     def __init__(__self__, *,
-                 read: Optional[_builtins.str] = None):
+                 read: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str read: (String) - The timeout for the read operation, e.g., `5m`.
+        :param pulumi.Input[_builtins.str] read: (String) - The timeout for the read operation, e.g., `5m`.
         """
         if read is not None:
             pulumi.set(__self__, "read", read)
 
     @_builtins.property
     @pulumi.getter
-    def read(self) -> Optional[_builtins.str]:
+    def read(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (String) - The timeout for the read operation, e.g., `5m`.
         """
         return pulumi.get(self, "read")
 
     @read.setter
-    def read(self, value: Optional[_builtins.str]):
+    def read(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "read", value)
 
 
