@@ -166,7 +166,7 @@ def get_certificate(certificate_id: Optional[_builtins.int] = None,
         timeouts=pulumi.get(__ret__, 'timeouts'))
 def get_certificate_output(certificate_id: pulumi.Input[Optional[_builtins.int]] = None,
                            domain: pulumi.Input[Optional[_builtins.str]] = None,
-                           timeouts: pulumi.Input[Optional[Optional[Union['GetCertificateTimeoutsArgs', 'GetCertificateTimeoutsArgsDict', 'outputs.GetCertificateTimeoutsResult']]]] = None,
+                           timeouts: pulumi.Input[Optional[Union['GetCertificateTimeoutsArgs', 'GetCertificateTimeoutsArgsDict', 'outputs.GetCertificateTimeoutsResult']]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetCertificateResult]:
     """
     Get information about a DNSimple SSL certificate.
